@@ -1,5 +1,8 @@
 # Harpe
 
+> [!NOTE]
+> **Archived. Not maintained.** Kept as research code. Its defensive counterpart, which I maintain, is [Apollon](https://github.com/antoniopaya22/apollon).
+
 ![Python](https://img.shields.io/badge/python-3-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-WGAN--GP-EE4C2C?logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/SDP_lab-docker--compose-2496ED?logo=docker&logoColor=white)
